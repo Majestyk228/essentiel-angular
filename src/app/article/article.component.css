@@ -1,0 +1,16 @@
+.articleInfo {
+	width: 18rem;
+}
+
+.nolike {
+	background-color: #4267B2;
+	color: white;
+}
+
+.show {
+	display: inline-block;
+}
+
+.hidden {
+	display: none;
+}
