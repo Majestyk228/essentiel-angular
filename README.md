@@ -1,4 +1,12 @@
-# Labonneaffaire
+# L'essentiel d'Angular
+
+Projet réalisé dans le cadre de la formation LinkedIn Learning **"L'essentiel d'Angular"**.
+
+## Description
+
+Créez des applications robustes et très réactives, avec un code bien structuré, dans l'environnement d'Angular. Si vous êtes débutant ou si vous avez de bonnes connaissances en langage JavaScript, ce cours est pour vous. Avec Maheva Dessart, développeuse web et formatrice, vous allez voir comment apporter une expérience utilisateur exceptionnelle à vos projets. Pour cela, vous allez étudier les principes de base du framework Angular, mettre en place les différents composants et services, et vous lancer dans le développement complet d'une petite application.
+
+---
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
 
